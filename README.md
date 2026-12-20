@@ -4,6 +4,8 @@
 
 [下载免费自检包](export-check.zip)　·　[查看 7 页安装指南](guide.pdf)　·　[下载虚构 Excel 样表](DEMO.xlsx)　·　[咨询正式版](#购买咨询)
 
+**[在线查看公开展示页](https://jackyfeng88.github.io/export-leads-showcase/)**　·　[使用条款、隐私与退款说明](https://jackyfeng88.github.io/export-leads-showcase/policies.html)
+
 ## 第一次用 GitHub
 
 点击仓库上方绿色 **Code → Download ZIP**。解压一次，双击 **index.html** 看展示页。里面的 **export-check.zip** 才是给 AI 的自检包。也可以单击上方的自检包链接再点 **Download raw file** 下载单个文件。请勿将整个仓库当作技能导入。
@@ -37,7 +39,7 @@
 
 ## 购买咨询
 
-**¥399 / 家企业**，一次购买，企业内部持续使用 v1.0.0。可见源码，正式版单独交付。请先确认运行环境和售后约定。
+**¥399 / 家企业**，一次购买，企业内部持续使用 v1.0.0。可见源码，正式版单独交付。在线支付开放情况请以展示页为准。请先确认运行环境和售后约定。不要依据个人转账截图索取下载。
 
 - 微信号 **fml-kuajing**
 - 邮箱 [fmllhj@gmail.com](mailto:fmllhj@gmail.com)

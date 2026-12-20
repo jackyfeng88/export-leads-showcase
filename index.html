@@ -6,17 +6,76 @@
 
 .hero{background:#103e36;color:#fff;border-radius:26px;padding:40px 44px;position:relative;overflow:hidden}.hero p{color:#e3eee8;max-width:620px;font-size:17px}.hero .eyebrow{color:#c1f297}.hero h1{font-size:44px;letter-spacing:1px;margin:15px 0 13px}.hero .btn{background:#c6f38d;color:#0d3e32;font-weight:700}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero .pale{background:#2b574c;color:#fff}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:16px 0 26px}.card{background:white;border:1px solid #d8e4df;display:block;padding:20px;border-radius:16px;text-decoration:none;color:#144339}.card:hover{border-color:#1d8468}.card p{font-size:14px}.card h3{font-size:20px}.card span{float:right;color:#538175}h2{font-size:23px;line-height:1.4;margin-bottom:10px}.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid #dce6df;padding:18px 0}.row a{font-weight:600}article{padding:28px 34px}article p{margin-bottom:10px}.label{font-size:14px;color:#39745a;font-weight:bold;margin-bottom:6px}.money{font-size:36px;font-weight:700;line-height:1.3}small{font-size:14px}.way{margin-top:25px}.call{background:#e1f0dc}.hero:after{content:"↗";font:bold 276px/.9 Arial;position:absolute;right:20px;top:8px;color:#b9ef9220;pointer-events:none}#sale{margin-top:17px}.wide{font-size:18px}.card strong{font:bold 26px Arial;color:#19443c}summary{cursor:pointer;font-weight:700}.card,.row,.hero{overflow-wrap:anywhere}details{margin-top:14px}.quote p{margin:0}
 @media(max-width:690px){.hero{padding:26px 21px}.hero h1{font-size:30px}.hero p{font-size:16px}.grid{grid-template-columns:1fr;gap:9px}.card{padding:15px 17px}.card h3{font-size:18px;margin:0}.hero:after{display:none}article{padding:23px 17px}.buttons{margin-top:18px}h2{font-size:20px}.tag{font-size:12px}}
+
+[hidden]{display:none!important}
+#sale{background:#fff;padding:32px 34px}
+#sale .money{white-space:nowrap;font-size:2.25rem}
+#sale .flex h2{margin:0}
+#sale .row{padding-bottom:0}
+#sale .row p{margin:0}
+#sale .product{margin:14px 0 18px}
+.paybox{background:#103e36;color:white;border-radius:18px;padding:22px 24px;margin:16px 0}
+.paybox h3{font-size:1.22rem;margin-bottom:6px}
+.paybox p{margin:0;color:#d9ede5}
+#paytypes{display:inline-block;border-radius:6px;padding:4px 10px;font-size:.88rem;font-weight:700;line-height:1.5;color:#143f34;background:#cbf59a;margin-bottom:12px}
+#checkout{margin-top:18px;font-weight:bold;background:#cbf59a}
+.rules{display:flex;flex-wrap:wrap;gap:10px 22px;margin:18px 0;font-size:1rem}
+details{padding:13px 0;border-top:1px solid #dce6df;margin:0}
+details p{margin:8px 0!important}
+#sale details:last-of-type{border-bottom:1px solid #dce6df}
+#sale .quote{margin-bottom:0}
+#sale .quote h3{margin:0}
+#sale .quote button{min-height:36px}
+.tag,.eyebrow{font-size:.875rem}button,.btn{font-size:1rem}
+@media(max-width:660px){#sale{padding:20px 16px}.paybox{padding:16px}#sale .money{font-size:1.9rem}.rules{gap:12px}#sale .flex{gap:6px}.btn{font-size:1rem}.hero{padding:23px 19px}}
 </style><body><div class="wrap"><header><div class="logo"><i>↗</i> EXPORT LEADS</div><span class="tag">免费展示版　 / 　v1.0.0</span></header>
 <div class="hero"><div class="eyebrow">B2B　 / 　工厂外贸版</div><h1>外贸寻客助手</h1><p>从产品和目标市场出发，整理潜在买家的官网、公开商务邮箱和 WhatsApp。每条线索都能回看来源，英文开发信由你审核。</p>
-<div class="buttons"><a class="btn" href="export-check.zip" download>免费下载自检包 ↓</a><a class="btn pale" href="demo.html">查看虚构样例 ↗</a><a class="btn pale" href="#sale">咨询正式版 · ¥399</a></div></div>
+<div class="buttons"><a class="btn" href="export-check.zip" download>免费下载自检包</a><a class="btn pale" href="demo.html">查看虚构样例</a><a class="btn pale" href="#sale">了解正式版 · ¥399</a></div></div>
 <div class="way"><h2>选择你正在用的 AI</h2><p>点下面的卡片看操作步骤。支持上传时，免费版请选择 export-check.zip，先测试环境。</p></div><div class="grid"><a class="card" href="guide.html#muse"><span>↗</span><h3>Muse</h3><p>先检查云电脑，再试运行文件</p></a><a class="card" href="guide.html#claude"><span>↗</span><h3>Claude</h3><p>新版 Plugins 与旧版 Customize</p></a><a class="card" href="guide.html#chatgpt"><span>↗</span><h3>ChatGPT</h3><p>桌面端、Codex 及对话附件</p></a></div>
 <article><div class="label">免费体验　 / 　无需提供客户信息</div><h2>先确认你的 AI 能做什么</h2>
 <p>上传后，复制下方指令发送给 AI。下载 CSV，核对回执码是否一致。这个测试仅验证基础运行条件，公开版不含采集程序或真实客户。</p>
 <div class="quote"><div class="flex"><h3>免费自检指令</h3><button data-copy>复制</button></div><p>请使用 export-check 做兼容性测试，允许访问 example.com 测试联网。请实际运行自检脚本，给我 CSV 下载文件和回执码。另说明有没有可用的联网搜索工具。未完成的项目请写“未验证”。</p></div>
 <div class="row"><div><b>想先看实际表格？</b><p>虚构 6 行输入，保留 4 家企业，生成 3 封草稿。</p></div><a class="btn" href="DEMO.xlsx" download>下载 Excel 样表 ↓</a></div></article>
-<article id="sale" class="call"><div class="flex"><h2>外贸寻客助手 · 正式版</h2><div class="money">¥399 <small>/ 家企业</small></div></div>
-<p>一次购买，企业内部持续使用当前版本。含 20 个行业起点、自定义行业、官网名单导入、历史去重、来源记录、Excel 和 5 种场景的英文草稿。</p>
-<p>需具备 Python 3.10+ 的电脑或 AI 环境，访问官网需联网。发现新企业还需搜索能力或自备名单。AI 与搜索服务费另计，不含代发，不保证数量和成交。</p>
-<div class="row"><div><b class="wide">微信号　fml-kuajing</b><br><a href="mailto:fmllhj@gmail.com">fmllhj@gmail.com</a></div><a class="btn dark" href="mailto:fmllhj@gmail.com?subject=%E5%92%A8%E8%AF%A2%E5%A4%96%E8%B4%B8%E5%AF%BB%E5%AE%A2%E5%8A%A9%E6%89%8B%20399%20%E5%85%83%E6%AD%A3%E5%BC%8F%E7%89%88&body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%20399%20%E5%85%83%E7%9A%84%E5%A4%96%E8%B4%B8%E5%AF%BB%E5%AE%A2%E5%8A%A9%E6%89%8B%E3%80%82%E6%88%91%E7%9A%84%E4%BA%A7%E5%93%81%E6%98%AF____%EF%BC%8C%E7%9B%AE%E6%A0%87%E5%B8%82%E5%9C%BA%E6%98%AF____%EF%BC%8C%E4%BD%BF%E7%94%A8%E7%9A%84%20AI%20%E6%98%AF____%EF%BC%8C%E8%87%AA%E6%A3%80%E7%BB%93%E6%9E%9C%E6%98%AF____%E3%80%82%E8%AF%B7%E5%B8%AE%E6%88%91%E7%A1%AE%E8%AE%A4%E8%83%BD%E5%90%A6%E4%BD%BF%E7%94%A8%EF%BC%8C%E4%BB%A5%E5%8F%8A%E8%B4%AD%E4%B9%B0%E5%92%8C%E4%BA%A4%E4%BB%98%E6%96%B9%E5%BC%8F%E3%80%82">用邮件咨询 ↗</a></div>
+<article id="sale"><div class="label">单企业授权　 / 　v1.0.0</div>
+<div class="flex"><h2>外贸寻客助手 · 正式版</h2><div class="money">¥399 <small>/ 家企业</small></div></div>
+<p class="product">一次购买，企业内部可持续使用当前版本。包含 20 个行业预设和自定义行业，可从官网清单提取公开业务联系方式、跨批次去重，导出 Excel 和 5 种场景的英文开发信草稿。</p>
+<div class="paybox" aria-live="polite"><span id="paytypes">微信支付与支付宝暂未开放</span>
+<h3 id="paystate">在线支付尚未开通</h3>
+<p id="paynote">目前可以免费自检或联系卖家咨询。请勿通过个人收款码转账，转账截图不能解锁下载。</p>
+<a id="checkout" class="btn" hidden target="_blank" rel="noopener noreferrer">在 FastSpring 查看 ¥399 订单</a></div>
+<details><summary>购买前需要准备什么？</summary><p>电脑或 AI 工作区需要能运行 Python 3.10 以上版本并导出文件。查官网需要联网，发现新企业还需搜索工具或自备名单。建议先试用 <a href="export-check.zip" download>免费自检包</a>。AI 与搜索服务费另计。</p></details>
+<details><summary>在线购买开放后，在哪里下载？</summary><p>由第三方平台核实付款并交付。完成付款后，在订单完成页下载 ZIP，或从收据邮件重新打开下载入口。请核对收件邮箱并保存订单号。公开展示页不提供正式版文件。</p></details>
+<details><summary>已扣款却收不到文件怎么办？</summary><p>请先检查订单状态及垃圾邮件，暂时不要重复付款。可将订单号和购买日期发给卖家核对。请勿发送密码、验证码、支付密钥或完整付款截图。</p></details>
+<nav class="rules" aria-label="购买说明"><a href="policies.html#terms">使用条款</a><a href="policies.html#privacy">隐私说明</a><a href="policies.html#refund">退款与交付</a></nav>
+<div class="row"><div><b class="wide">微信号　fml-kuajing</b><br><a href="mailto:fmllhj@gmail.com">fmllhj@gmail.com</a></div><a class="btn dark" href="mailto:fmllhj@gmail.com?subject=%E5%92%A8%E8%AF%A2%E5%A4%96%E8%B4%B8%E5%AF%BB%E5%AE%A2%E5%8A%A9%E6%89%8B%20399%20%E5%85%83%E6%AD%A3%E5%BC%8F%E7%89%88&body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%20399%20%E5%85%83%E7%9A%84%E5%A4%96%E8%B4%B8%E5%AF%BB%E5%AE%A2%E5%8A%A9%E6%89%8B%E3%80%82%E6%88%91%E7%9A%84%E4%BA%A7%E5%93%81%E6%98%AF____%EF%BC%8C%E7%9B%AE%E6%A0%87%E5%B8%82%E5%9C%BA%E6%98%AF____%EF%BC%8C%E4%BD%BF%E7%94%A8%E7%9A%84%20AI%20%E6%98%AF____%EF%BC%8C%E8%87%AA%E6%A3%80%E7%BB%93%E6%9E%9C%E6%98%AF____%E3%80%82%E8%AF%B7%E5%B8%AE%E6%88%91%E7%A1%AE%E8%AE%A4%E8%83%BD%E5%90%A6%E4%BD%BF%E7%94%A8%EF%BC%8C%E4%BB%A5%E5%8F%8A%E8%B4%AD%E4%B9%B0%E5%92%8C%E4%BA%A4%E4%BB%98%E6%96%B9%E5%BC%8F%E3%80%82">用邮件咨询</a></div>
 <div class="quote"><div class="flex"><h3>微信咨询文案</h3><button data-copy>复制</button></div><p>你好，我想了解 399 元的外贸寻客助手。我的产品是____，目标市场是____，使用的 AI 是____，自检结果是____。请帮我确认能否使用，以及购买和交付方式。</p></div></article><footer><span>外贸寻客助手　·　微信 fml-kuajing　 / 　<a href="mailto:fmllhj@gmail.com">fmllhj@gmail.com</a></span><a href="guide.pdf">下载 7 页使用手册 ↗</a></footer></div><script>document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',async()=>{
-let el=btn.closest('.quote').querySelector('p'),txt=el.innerText;try{await navigator.clipboard.writeText(txt);btn.innerText='已复制'}catch(e){let r=document.createRange();r.selectNodeContents(el);let s=window.getSelection();s.removeAllRanges();s.addRange(r);btn.innerText='已选中，请手动复制'}setTimeout(()=>btn.innerText='复制',3000)}));</script></body></html>
+let el=btn.closest('.quote').querySelector('p'),txt=el.innerText;try{await navigator.clipboard.writeText(txt);btn.innerText='已复制'}catch(e){let r=document.createRange();r.selectNodeContents(el);let s=window.getSelection();s.removeAllRanges();s.addRange(r);btn.innerText='已选中，请手动复制'}setTimeout(()=>btn.innerText='复制',3000)}));
+// This is a public outbound link, never a payment verifier or a file entitlement.
+function approvedCheckout(c) {
+  if (!c || c.active !== true || c.priceFen !== 39900 || c.currency !== 'CNY' ||
+      c.provider !== 'fastspring' || c.product !== 'exportleads399' ||
+      c.deliveryVerified !== true || c.wechatApproved !== true || c.alipayVerified !== true ||
+      typeof c.url !== 'string' || c.url.length > 340) return '';
+  // Only the seller's permanent product page, no redirects, query overrides, sessions or credentials.
+  const m = /^https:\/\/([a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)\.onfastspring\.com\/(?:[A-Za-z0-9_-]+\/){0,3}exportleads399\/?$/.exec(c.url);
+  if (!m || m[0] !== c.url || /^(test|sandbox|demo|example|yourexamplestore)$/i.test(m[1]) ||
+      /\/(test|session|sandbox|receipt|download)\//i.test(c.url) || new URL(c.url).href !== c.url) return '';
+  return c.url;
+}
+async function configureShop() {
+  if (location.protocol !== 'https:') return;
+  try {
+    const r = await fetch('./checkout.json',{credentials:'omit',cache:'no-store',redirect:'error'});
+    if (!r.ok || !r.headers.get('content-type')?.includes('application/json')) return;
+    const url = approvedCheckout(await r.json());
+    if (!url) return;
+    const go = document.getElementById('checkout');
+    go.href = url;
+    go.hidden = false;
+    document.getElementById('paystate').textContent = '前往 FastSpring 收银台';
+    document.getElementById('paynote').textContent = '请确认商品名与应付总额 ¥399.00。付款后在订单页点 Download Now，或查看收据邮件。可用方式以收银台为准。';
+    document.getElementById('paytypes').textContent = '微信支付　/　支付宝';
+  } catch { /* The contact path remains available when checkout is offline. */ }
+}
+configureShop();
+</script></body></html>
