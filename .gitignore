@@ -1,0 +1,11 @@
+# Only publish reviewed showcase assets
+*
+!/.gitignore
+!/README.md
+!/index.html
+!/guide.html
+!/guide.pdf
+!/demo.html
+!/DEMO.xlsx
+!/export-check.zip
+!/.nojekyll
