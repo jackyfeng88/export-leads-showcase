@@ -39,7 +39,7 @@
 
 ## 购买咨询
 
-**¥399 / 家企业**，一次购买，企业内部持续使用 v1.0.0。可见源码，正式版单独交付。正式版计划通过砖块儿交付，在线购买开放情况请以[展示页](https://jackyfeng88.github.io/export-leads-showcase/#sale)为准。请先确认运行环境和售后约定。不要依据个人转账截图索取下载。
+**¥399 / 家企业**，一次购买，企业内部持续使用 v1.0.0。可见源码，正式版单独交付。正式版通过砖块儿交付，在线购买开放情况请以[展示页](https://jackyfeng88.github.io/export-leads-showcase/#sale)为准。请先确认运行环境和售后约定。不要依据个人转账截图索取下载。
 
 - 微信号 **fml-kuajing**
 - 邮箱 [fmllhj@gmail.com](mailto:fmllhj@gmail.com)

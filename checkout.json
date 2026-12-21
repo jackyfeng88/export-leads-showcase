@@ -3,9 +3,14 @@
   "product": "exportleads399",
   "currency": "CNY",
   "priceFen": 39900,
-  "active": false,
+  "active": true,
   "wechatApproved": false,
-  "alipayVerified": false,
-  "deliveryVerified": false,
-  "url": ""
+  "alipayVerified": true,
+  "deliveryVerified": true,
+  "url": "https://zhuankuai.com/o/bread/u0cgaL0",
+  "verification": {
+    "payment": "public_product_alipay_only",
+    "delivery": "platform_preview_locked_and_unlocked",
+    "realOrderTested": false
+  }
 }
